@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE centros SYSTEM "centros.dtd">
+<centros>
+    <ies id="IES001">
+        <nombreCentro>IES Tecnológico</nombreCentro>
+        <localidad>Madrid</localidad>
+        <CP>28001</CP>
+        <estudios>
+            <ciclo_formativo id="CF001">
+                <alumno n="1">
+                    <nombreAlumno>Carlos</nombreAlumno>
+                    <apellido>Pérez</apellido>
+                    <nota>8.5</nota>
+                </alumno>
+                <alumna n="2">
+                    <nombreAlumno>Lucía</nombreAlumno>
+                    <apellido>Gómez</apellido>
+                </alumna>
+            </ciclo_formativo>
+            <ciclo_formativo id="CF002">
+                <alumno n="3">
+                    <nombreAlumno>David</nombreAlumno>
+                    <apellido>Fernández</apellido>
+                    <nota>7.0</nota>
+                </alumno>
+            </ciclo_formativo>
+        </estudios>
+    </ies>
+
+    <ies id="IES002">
+        <nombreCentro>IES Innovación</nombreCentro>
+        <localidad>Barcelona</localidad>
+        <estudios>
+            <ciclo_formativo id="CF003">
+                <alumna n="4">
+                    <nombreAlumno>María</nombreAlumno>
+                    <apellido>López</apellido>
+                    <nota>9.2</nota>
+                </alumna>
+            </ciclo_formativo>
+            <ciclo_formativo>
+                <alumno n="5">
+                    <nombreAlumno>Sergio</nombreAlumno>
+                    <apellido>Martínez</apellido>
+                </alumno>
+            </ciclo_formativo>
+        </estudios>
+    </ies>
+</centros>

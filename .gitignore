@@ -1,0 +1,20 @@
+# IDE
+nbproject/
+.idea/
+.vscode/
+build.xml
+manifest.mf
+
+# OS
+.DS_Store
+__MACOSX/
+Thumbs.db
+
+# Temp
+*.exe
+*.rar
+*.zip
+*.ppt
+*.pdf
+*.log
+scoped_dir*/

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<libro xmlns="http://www.google.com"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:schemaLocation="http://www.google.com ejercicio3.xsd">
+    <titulo></titulo>
+    <indice>
+        <capitulo1 nombre="La comunidad del ajillo">
+            Se reunen con bilbo bolson y se queda trastornado por el anillo de las narices
+        </capitulo1>
+        <capitulo2 nombre=""></capitulo2>
+        <capitulo3 nombre=""></capitulo3>
+        <capituloFinal nombre="">
+            <intro></intro>
+            <nudo></nudo>
+            <desarrollo>
+                
+            </desarrollo>
+        </capituloFinal>
+    </indice>
+    <protagonista>
+        <nombre mote="El portador del anillo"></nombre>
+        <apellido></apellido>
+    </protagonista>
+</libro>

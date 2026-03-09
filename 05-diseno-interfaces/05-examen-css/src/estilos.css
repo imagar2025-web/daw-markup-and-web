@@ -1,0 +1,124 @@
+/*Reset basico en el cuerpo y estilos generales de la pagina*/
+body {
+    width: 100%;
+    height: 100%;
+    padding: 0%;
+    margin: 0%;
+    font-family: Arial, Helvetica;
+    box-sizing: border-box;
+    background-color: #FAFAFA;
+    display: flex;
+    flex-direction: column;
+}
+
+/*Estilos generales de los titulos*/
+h1,
+h2,
+h3 {
+    font-family: 'Times New Roman';
+    color: #D32F2F;
+}
+
+h2 {
+    padding-bottom: 10px;
+    border-bottom: 1px solid #D32F2F;
+}
+
+h1 {
+    font-size: 26px;
+}
+
+h2 {
+    font-size: 22px;
+}
+
+p {
+    font-size: 16px;
+}
+
+/*
+    Especificamos clases de los colores que vamos a reiterar en el documento
+*/
+
+.colorSecundario {
+    color: #FBC02D;
+}
+
+.colorConstraste {
+    color: #1b5e20;
+}
+
+/*Seccion De los apartados del documento*/
+/*Distribucion de los elementos con el flexbox de los contenedores padres*/
+header {
+    height: 35%;
+    padding: 10px;
+    background-color: lightyellow;
+    display: flex;
+    gap: 10px;
+    flex-direction: row;
+    align-items: center;
+    border-bottom: 1px solid red;
+}
+
+#cuerpo_pagina {
+    height: 60%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+footer {
+    height: 15%;
+    margin-top: 10%;
+    border-top: 3px solid red;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1px;
+    background-color: black;
+    color: azure;
+}
+
+
+/*
+Especificamos las particuladirades de los contenedores padres
+con los selectores de clase 
+*/
+
+header>img {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    border-radius: 60px;
+}
+
+#hero {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+}
+
+#premios>ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#premios>ul>li {
+    width: 100%;
+    height: auto;
+    background-color: lightyellow;
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid #FBC02D;
+    box-shadow: 0.1px 1px 5px black;
+}
+
+
+
+/*Seccion del pie de pagina*/

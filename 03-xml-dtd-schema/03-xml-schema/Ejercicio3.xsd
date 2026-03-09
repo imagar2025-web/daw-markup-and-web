@@ -1,0 +1,72 @@
+<?xml version="1.0"?>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/XML/XmlSchema.xsd to edit this template
+-->
+
+<xs:schema 
+           xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://www.google.com">
+    <xs:element name="libro">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="titulo"/>
+                <xs:element name="indice">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="capitulo1">
+                                <xs:complexType>
+                                    <xs:simpleContent>
+                                        <xs:extension base="xs:strign">
+                                            <xs:attribute name="nombre"/>
+                                        </xs:extension>
+                                    </xs:simpleContent>
+                                </xs:complexType>
+                            </xs:element>
+                            <xs:element name="capitulo2">
+                                <xs:complexType>
+                                    <xs:simpleContent>
+                                        <xs:extension base="xs:strign">
+                                            <xs:attribute name="nombre"/>
+                                        </xs:extension>
+                                    </xs:simpleContent>
+                                </xs:complexType>
+                            </xs:element>
+                            <xs:element name="capitulo3">
+                                <xs:complexType>
+                                    <xs:simpleContent>
+                                        <xs:extension base="xs:strign">
+                                            <xs:attribute name="nombre"/>
+                                        </xs:extension>
+                                    </xs:simpleContent>
+                                </xs:complexType>
+                            </xs:element>
+                            <xs:element name="capituloFinal">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="intro"/>
+                                        <xs:element name="nudo"/>
+                                        <xs:element name="desarrollo"/>
+                                    </xs:sequence>
+                                    <xs:attribute name="nombre"/>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+                <xs:element name="protagonista">
+                    <xs:complexType>
+                        <xs:simpleContent>
+                            <xs:extension base="xs:strign">
+                                <xs:attribute name="mote"/>
+                            </xs:extension>
+                        </xs:simpleContent>
+                    </xs:complexType>
+                </xs:element>
+                <xs:element name="apellidos"/>
+            </xs:sequence>
+            
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/html.html to edit this template
+-->
+<html>
+    <head>
+        <title>TODO supply a title</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script>
+            window.onload= function miFuncion(){
+                document.getElementById("pulsame2").onclick=mostrarMensaje;
+            };
+            
+            function mostrarMensaje(){
+                alert("Gracias por emplear este boton");
+            };
+            
+        </script>
+    </head>
+    <body>
+        <div id="miFondoCambiante" style="width: 100px; height: 200px; border: thin solid silver;"
+            onmouseover="this.style.borderColor='black';"
+            onmouseout="this.style.borderColor='silver';">
+            <h1>Hola mundo</h1>     
+        </div>
+        <input type="button" value="Pulsame" onclick="mostrarMensaje"/>
+        <input id="pulsame2" type="button" value="Pulsame" onclick="alert('pedri');"/>
+    </body>
+</html>

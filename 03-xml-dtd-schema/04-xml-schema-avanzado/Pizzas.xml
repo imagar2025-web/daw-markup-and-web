@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<pizzas xmlns="http://www.google.com"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.google.com pizzasSchema.xsd">
+    
+    <pizza nombre="Barbacoa" precio="8">
+        <Ingrediente nombre="Salsa Barbacoa"/>
+        <Ingrediente nombre="Mozzarella"/>
+        <Ingrediente nombre="Pollo"/>
+        <Ingrediente nombre="Bacon"/>
+        <Ingrediente nombre="Ternera"/>
+    </pizza>
+    <pizza nombre="Margarita" precio="6">
+        <Ingrediente nombre="Tomate"/>
+        <Ingrediente nombre="Jamón"/>
+        <Ingrediente nombre="Queso"/>
+    </pizza>
+</pizzas>

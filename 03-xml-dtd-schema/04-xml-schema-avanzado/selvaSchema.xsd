@@ -1,0 +1,30 @@
+
+
+
+<schema version="1.0"
+    xmlns="http://www.w3.org/2001/XMLSchema">
+    <element name="selva">
+        <complexType>
+            <sequence>
+                <element name="animal" maxOccurs="unbounded">
+                    <complexType>
+                        <sequence>
+                            <element name="nombre" type="string"/>
+                            <element name="tipo" type="string"/>
+                            <element name="color" type="string"/>
+                            <element name="edad" type="positiveInteger"/>
+                        </sequence>
+                        <attribute name="genero" use="required">
+                            <simpleType>
+                                <restriction base="string">
+                                    <enumeration value="Macho"/>
+                                    <enumeration value="Hembra"/>
+                                </restriction>
+                            </simpleType>
+                        </attribute>
+                    </complexType>
+                </element>
+            </sequence>
+        </complexType>
+    </element>
+</schema>

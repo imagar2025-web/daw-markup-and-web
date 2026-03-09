@@ -1,0 +1,17 @@
+body{
+    margin-right: 10px;
+    background-color: gainsboro;
+    margin: 10px;
+   
+}
+a{
+    color: black;
+   
+}
+a:hover{
+    color: blue;
+}
+input{
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}

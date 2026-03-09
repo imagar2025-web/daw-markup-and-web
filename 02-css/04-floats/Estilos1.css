@@ -1,0 +1,29 @@
+.Bloque1{
+    width: 30%;
+    border: 1px solid red;
+    float: right;
+}
+.Bloque2{
+    width: 30%;
+    border: 1px solid blue;
+    float: left;
+}
+.Bloque3{
+    border: 1px solid black;
+    clear: both;
+    text-align: center;
+}
+#Contenedor{
+    width: 300px;
+    margin: auto;
+    border: 1px solid black;
+    overflow: auto;
+}
+.flotante{
+    float: left;
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    
+    
+}

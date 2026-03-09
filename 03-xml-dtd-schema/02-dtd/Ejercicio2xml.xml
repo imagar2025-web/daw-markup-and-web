@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/XML/XMLDocument.xml to edit this template
+-->
+
+<<!DOCTYPE correos SYSTEM "ejercicio2.dtd">>
+
+
+<correos>
+<correo>
+    <para>
+        
+    </para>
+    <cc></cc>
+    <cco></cco>
+    <asunto></asunto>
+    <cuerpo>
+    </cuerpo>
+</correo>
+<correo>
+    <para>
+        
+    </para>
+    <cc></cc>
+    <cco></cco>
+    <asunto></asunto>
+    <cuerpo>
+    </cuerpo>
+</correo>
+
+</correos>
+

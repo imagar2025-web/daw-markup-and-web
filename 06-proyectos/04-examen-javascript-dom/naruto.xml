@@ -1,0 +1,91 @@
+<?xml version="1.0"?>
+<naruto xmlns="https://en.wikipedia.org/wiki/Naruto"
+		xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+		xsi:schemaLocation="https://en.wikipedia.org/wiki/Naruto naruto.xsd">
+	<aldeas>
+		<aldea nombre="Hoja" id="a001">
+			<elementoPrimario>Viento</elementoPrimario>
+			<kage titulo="Hokage">
+				<nombre clanKage="Sarutobi">Hiruzen</nombre>
+				<numeroKage>Tercero</numeroKage>
+			</kage>
+		</aldea>
+		<aldea nombre="Arena" id="a002">
+			<elementoPrimario>Tierra</elementoPrimario>
+			<kage titulo="Kazekage">
+				<nombre>Gaara</nombre>
+				<numeroKage>Quinto</numeroKage>
+			</kage>
+		</aldea>
+		<aldea nombre="Lluvia" id="a003">
+			<elementoPrimario>Agua</elementoPrimario>
+			<kage titulo="Desconocido">
+				<nombre>Hanzo</nombre>
+				<numeroKage>Desconocido</numeroKage>
+			</kage>
+		</aldea>
+	</aldeas>
+	<ninjas>
+		<ninja codigoAldea="a001">
+			<nombre>Naruto</nombre>
+			<clan>Uzumaki</clan>
+			<elemento>Viento</elemento>
+			<tecnicas>
+				<tecnica creador="Toibirama Senju">
+					<nombreTecnica>Kage Bunshin no Jutsu</nombreTecnica>
+					<tipoChakra>Estandar</tipoChakra>
+				</tecnica>
+				<tecnica creador="Minato Namikaze">
+					<nombreTecnica>Rassengan</nombreTecnica>
+					<tipoChakra>Viento</tipoChakra>
+				</tecnica>
+			</tecnicas>
+		</ninja>
+		<ninja codigoAldea="a001">
+			<nombre>Sasuke</nombre>
+			<clan>Uchiha</clan>
+			<elemento>Rayo</elemento>
+			<tecnicas>
+				<tecnica>
+					<nombreTecnica>Amaterasu</nombreTecnica>
+					<tipoChakra>Sharingan</tipoChakra>
+				</tecnica>
+				<tecnica creador="Kakashi Hatake">
+					<nombreTecnica>Chidori</nombreTecnica>
+					<tipoChakra>Rayo</tipoChakra>
+					<idTecnica>T0001</idTecnica>
+				</tecnica>
+			</tecnicas>
+		</ninja>
+		<ninja codigoAldea="a002">
+			<nombre>Gaara</nombre>
+			<clan>Kazekage</clan>
+			<elemento>Arena</elemento>
+			<tecnicas>
+				<tecnica creador="Gaara">
+					<nombreTecnica>Sabaku Kyū</nombreTecnica>
+					<tipoChakra>Arena</tipoChakra>
+				</tecnica>
+			</tecnicas>
+		</ninja>
+		<ninja codigoAldea="a003">
+			<nombre>Nagato "Pain"</nombre>
+			<clan>Uzumaki</clan>
+			<elemento>todos</elemento>
+			<tecnicas>
+				<tecnica>
+					<nombreTecnica>Deva Path</nombreTecnica>
+					<tipoChakra>Rinnengan</tipoChakra>
+				</tecnica>
+				<tecnica creador="Sabio de los 6 caminos">
+					<nombreTecnica>Naraka Path</nombreTecnica>
+					<tipoChakra>Rinnengan</tipoChakra>
+				</tecnica>
+			</tecnicas>
+		</ninja>
+	</ninjas>	
+</naruto>
+
+
+
+

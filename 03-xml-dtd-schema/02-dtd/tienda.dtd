@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+
+    <!ELEMENT tienda (consola+)>
+        <!ELEMENT consola (juego*, accesorio*)>
+        <!ELEMENT juego ((nombre, precio)|(precio,nombre) , descripcion, (idioma | descuento)?)>
+             <!ELEMENT nombre (#PCDATA)>
+             <!ELEMENT precio (#PCDATA)>
+             <!ELEMENT descripcion (#PCDATA)>
+             <!ELEMENT idioma (#PCDATA)>
+             <!ELEMENT descuento (#PCDATA)>
+        <!ELEMENT accesorio (nombre, precio, validoPara)>
+            <!ELEMENT validoPara (#PCDATA)>
+            <!--Los elementos y atributos definidos con anteriodidad solo se pueden definir una vez
+                por lo que determina su estructura de aparición es como la que indique su padre-->
+    <!ATTLIST consola nombre CDATA #REQUIRED>
+    <!ATTLIST consola id ID #REQUIRED>
+    <!ATTLIST juego id ID #REQUIRED>
+    <!ATTLIST juego idref IDREF #REQUIRED>
+    <!ATTLIST accesorio tipo CDATA #IMPLIED>
+    <!ATTLIST accesorio idref IDREF #REQUIRED>
+    <!ATTLIST precio moneda CDATA #IMPLIED>

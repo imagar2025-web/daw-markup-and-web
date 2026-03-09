@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/XML/XMLDocument.xml to edit this template
+-->
+
+<!-- los Elementos son los elementos son lo que corresponde a las etiquetas, estos elementos se les puede
+    añadir atributos los cuales al igual que los elementos se pueden inventar añadiendo especificaciones 
+    a esos elementos que hemos creados -->
+
+<tienda>
+    <productos>
+        <consolas>
+            <Play>
+                <precio></precio>
+                <garantia></garantia>
+            </Play>
+            <Xbox>
+                <precio></precio>
+                <garantia></garantia>
+            </Xbox>
+            <SteamDeck>
+                <precio></precio>
+                <garantia></garantia>
+            </SteamDeck>
+        </consolas>
+    </productos>
+</tienda>
+
+<!--Considerando este como otro XML distinto la aplicaicon de los atributos podriamos realizarla de esta
+    manera-->
+<tienda>
+    <productos>
+        <consolas>
+            <consola name="ps4">
+                <precio></precio>
+                <garantia></garantia>
+            </consola>
+            <consola name="Xbox">
+                <precio></precio>
+                <garantia></garantia>
+            </consola>
+            <consola name="Steam deck">
+                <precio moneda="Euro"></precio>
+                <garantia></garantia>
+            </consola>
+        </consolas>
+    </productos>
+</tienda>

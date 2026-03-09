@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/XML/XMLDocument.xml to edit this template
+-->
+
+<mail xmls:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="Ejemplo2.xsd">
+    <de>sdjbnfjds</de>
+    <para>dsf</para>
+    <copia>dsdsf</copia>
+    <copiaOculta>xcvfgv</copiaOculta>
+    <asunto>asdfsaf</asunto>
+    <cuerpo>sdfsdff</cuerpo>
+</mail>
+

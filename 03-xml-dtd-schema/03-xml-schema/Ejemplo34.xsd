@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    
+    <element name="mail">
+        <complexType>
+            <sequence>
+                <element name="de" type="String"/>
+                <element name="para" type="String"/>
+                <element name="copia" type="String"/>
+                <element name="copiaOculta" type="String"/>
+                <element name="asunto" type="String"/>
+                <element name="cuerpo" type="String"/>
+            </sequence>
+        </complexType>
+        
+    </element>
+</xs:schema>

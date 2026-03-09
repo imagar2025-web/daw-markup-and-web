@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/XML/XMLDocument.xml to edit this template
+-->
+
+
+
+<!-- La etiqueta padre puede ser llamada de la manera que quiera -->
+<!-- Todos los elementos han de abrirse y cerrarse ademas de que se emplea una estructura jerarquica
+    De padres e hijo como se puede ver en el ejemplo -->
+
+<tienda>
+    <productos>
+        <consolas>
+            <Play>
+                <precio></precio>
+                <garantia></garantia>
+            </Play>
+            <Xbox>
+                <precio></precio>
+                <garantia></garantia>
+            </Xbox>
+            <SteamDeck>
+                <precio></precio>
+                <garantia></garantia>
+            </SteamDeck>
+        </consolas>
+    </productos>
+</tienda>
+

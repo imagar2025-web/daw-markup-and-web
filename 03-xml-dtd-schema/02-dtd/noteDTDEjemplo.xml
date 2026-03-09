@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE note SYSTEM noteDTD.dtd>
+<note>
+    <to>Iván</to>
+    <from>Diego</from>
+    <heading>Recordatorios</heading>
+    <body>No te olvides que hemos quedado para entrenar</body>
+    <contacData>
+        <phone></phone>
+        <mail>
+            <personalMail></personalMail>
+            <profesionalMail></profesionalMail>
+        </mail>
+        <direccion>C/Valeras nº 11</direccion>
+    </contacData>
+</note>
+

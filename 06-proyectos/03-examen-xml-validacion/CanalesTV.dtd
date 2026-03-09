@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<!ELEMENT canalesTV (canal+,programa+,(director | directora),telediarioMatinal)>
+    <!ELEMENT canal (#PCDATA)>
+    <!ELEMENT programa (horario,nivelAudiencia,presentador,contenidos?)>
+        <!ELEMENT horario (#PCDATA)>
+        <!ELEMENT nivelAudiencia (#PCDATA)>
+        <!ELEMENT presentador (#PCDATA)>
+        <!ELEMENT contenidos (contenidosInfantiles,contenidosAdultos)>
+            <!ELEMENT contenidosInfantiles (#PCDATA)>
+            <!ELEMENT contenidosAdultos (#PCDATA)>
+    <!ELEMENT director (nombreDirector,apellidosDirector)>
+        <!ELEMENT nombreDirector (#PCDATA)>
+        <!ELEMENT apellidosDirector (#PCDATA)>
+    <!ELEMENT directora (nombreDirectora,apellidosDirectora)>
+        <!ELEMENT nombreDirectora (#PCDATA)>
+        <!ELEMENT apellidosDirectora (#PCDATA)>
+    <!ELEMENT telediarioMatinal (presentadorNoticias+,horario,deportes)>
+        <!ELEMENT presentadorNoticias ((nombrePresentador,apellidosPresentador)|(apellidosPresentador,nombrePresentador))>
+            <!ELEMENT nombrePresentador (#PCDATA)>
+            <!ELEMENT apellidosPresentador (#PCDATA)>
+        <!ELEMENT deportes (futbol,baloncesto,tenis)>
+            <!ELEMENT futbol (#PCDATA)>
+            <!ELEMENT baloncesto (#PCDATA)>
+            <!ELEMENT tenis (#PCDATA)>
+        
+<!ATTLIST canal id ID #REQUIRED>
+<!ATTLIST canal nombreCanal CDATA #IMPLIED>
+<!ATTLIST programa idCanal  IDREF #REQUIRED>
+    <!ATTLIST contenidosInfantiles PEGI CDATA #REQUIRED>
+
+
+            
+        
+        
+        
+    

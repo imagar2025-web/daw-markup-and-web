@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/XML/XmlSchema.xsd to edit this template
+-->
+
+<xs:schema 
+           xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://www.google.com">
+    <xs:element name="empresa">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="cotizacion">
+                    <xs:complexType>
+                        <xs:simpleContent>
+                            <xs:extension base="xs:string">
+                                <xs:attribute name="id" type="xs:string"/>
+                            </xs:extension>
+                        </xs:simpleContent>
+                    </xs:complexType>
+                </xs:element>    
+            <xs:element name="cotizacion"/>
+            <xs:element name="beneficios">
+                <xs:complexType>
+                    <xs:simpleContent>
+                        <xs:extension base="xs:strign">
+                            <xs:attribute name="moneda"/>
+                        </xs:extension>
+                    </xs:simpleContent>
+                </xs:complexType>
+            </xs:element>
+            <xs:element name="presidente">
+                <xs:complexType>
+                    <xs:sequence>
+                        <xs:element name="nombre"/>
+                        <xs:element name="apellidos"/>
+                    </xs:sequence>
+                    <xs:attribute name="dni"/>
+                </xs:complexType>
+            </xs:element>
+                
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>   
+</xs:schema>

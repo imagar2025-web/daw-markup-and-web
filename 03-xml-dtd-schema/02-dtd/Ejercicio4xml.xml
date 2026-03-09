@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE editor SYSTEM 'Ejercicio4.dtd'>
+
+
+
+<editor>
+    <parrafo>Este es un texto sin formato.</parrafo>
+    <parrafo><negrita>Este texto está en negrita.</negrita></parrafo>
+    <parrafo><cursiva>Este texto está en cursiva.</cursiva></parrafo>
+    <parrafo><negrita>Texto en negrita y <cursiva>cursiva anidada</cursiva>.</negrita></parrafo>
+    <parrafo><cursiva>Texto en cursiva y <negrita>negrita anidada</negrita>.</cursiva></parrafo>
+</editor>

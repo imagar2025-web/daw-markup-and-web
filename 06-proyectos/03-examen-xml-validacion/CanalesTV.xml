@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<!DOCTYPE canalesTV SYSTEM "CanalesTV.dtd">
+
+<canalesTV>
+    <canal id="P001" nombreCanal="NEOX">l65</canal>
+    <canal id="P002">33</canal>
+    <programa idCanal="P001">
+        <horario>14:00-15:00</horario>
+        <nivelAudiencia>100</nivelAudiencia>
+        <presentador>Jose Vaquero</presentador>
+        <contenidos>
+            <contenidosInfantiles PEGI="66">Pepa pig</contenidosInfantiles>
+            <contenidosAdultos>Teletienda</contenidosAdultos>
+        </contenidos>
+    </programa>
+    <programa idCanal="P002">
+        <horario>17:00-18:00</horario>
+        <nivelAudiencia>100</nivelAudiencia>
+        <presentador>Broncano</presentador>
+    </programa>
+    <director>
+        <nombreDirector>Antonio </nombreDirector>
+        <apellidosDirector>Lobato</apellidosDirector>
+    </director>
+    <telediarioMatinal>
+        <presentadorNoticias>
+            <nombrePresentador>Pablo</nombrePresentador>
+            <apellidosPresentador>Motos</apellidosPresentador>
+        </presentadorNoticias>
+        <presentadorNoticias>
+            <apellidosPresentador>Segura</apellidosPresentador>
+            <nombrePresentador>Santiago</nombrePresentador>
+        </presentadorNoticias>
+        <horario>15:00-16:00</horario>
+        <deportes>
+            <futbol>BC-MAD</futbol>
+            <baloncesto>NBA</baloncesto>
+            <tenis>Copa francia</tenis>
+        </deportes>
+    </telediarioMatinal>
+
+</canalesTV>

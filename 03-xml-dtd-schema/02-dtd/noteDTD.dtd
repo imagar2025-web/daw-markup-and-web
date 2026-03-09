@@ -1,0 +1,11 @@
+<!ELEMENT note (to,from,heading,body,conctacData)>
+    <!ELEMENT to (#PCDATA)>
+    <!ELEMENT form (#PCDATA)>
+    <!ELEMENT heading (#PCDATA)>
+    <!ELEMENT body (#PCDATA)>
+    <!ELEMENT conctacData(phone,mail,direccion?)>
+        <!ELEMENT phone (#PCDATA)>
+        <!ELEMENT mail (personalMail,profesionalMail)>
+            <!ELEMENT personalMail (#PCDATA)>
+            <!ELEMENT profesionalMail (#PCDATA)>
+        <!ELEMENT direccion (#PCDATA)>

@@ -1,0 +1,17 @@
+<!ELEMENT centros (ies+)>
+<!ELEMENT ies (nombreCentro, localidad, CP?, estudios)>
+<!ELEMENT nombreCentro (#PCDATA)>
+<!ELEMENT localidad (#PCDATA)>
+<!ELEMENT CP (#PCDATA)>
+<!ELEMENT estudios (ciclo_formativo+)>
+<!ELEMENT ciclo_formativo (alumno | alumna)+>
+<!ELEMENT alumno (nombreAlumno, apellido, nota?)>
+<!ELEMENT alumna (nombreAlumno, apellido, nota?)>
+<!ELEMENT nombreAlumno (#PCDATA)>
+<!ELEMENT apellido (#PCDATA)>
+<!ELEMENT nota (#PCDATA)>
+
+<!ATTLIST ies id CDATA #REQUIRED>
+<!ATTLIST ciclo_formativo id CDATA #IMPLIED>
+<!ATTLIST alumno nº CDATA #REQUIRED>
+<!ATTLIST alumna nº CDATA #REQUIRED>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/XML/XMLDocument.xml to edit this template
+-->
+
+
+<!-- Los name space sirven para evitar confusiones en etiquetas iguales que guardan
+    distinta informacion declarandose de la siguiente manera xmlns:nombreDelPrefijo="direccion url"
+    Ejemplos:-->
+<root xmlns:j="https://aulavirtual33.educa.madrid.org/ies.domenicoscarlat.aranjuez/pluginfile.php/51600/mod_resource/content/1/Namespaces5.pdf">
+<root xmlns:p="https://aulavirtual33.educa.madrid.org/ies.domenicoscarlat.aranjuez/course/view.php?id=532">
+    <Productos>
+        <p:producto>
+            <p:nombre></p:nombre>
+            <p:olor></p:olor>
+            <p:capacidad></p:capacidad>
+        </p:producto> 
+        <j:producto>
+            <j:titulo></j:titulo>
+            <j:tiempoEstimado></j:tiempoEstimado>
+            <j:dificultad></j:dificultad>
+        </j:producto>
+    </Productos>
+</root>
+

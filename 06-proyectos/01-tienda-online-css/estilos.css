@@ -1,0 +1,171 @@
+/* ======= RESETEO BÁSICO ======= */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    width: auto;
+    height: 950px;
+}
+
+
+/* ======= HEADER SUPERIOR ======= */
+
+#top_header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: rgb(198, 197, 197);
+    border-bottom: 2px solid #00754A;
+}
+
+#top_header img {
+    width: 120px;
+    height: auto;
+}
+
+#top_header h1 {
+    color: rgb(5, 112, 5);
+    font-size: 1.8em;
+}
+
+
+/* ======= MENÚ DE NAVEGACIÓN ======= */
+
+#navegationMenu {
+    position: sticky;
+    top: 0;
+    background-color: rgb(58, 177, 58);
+    z-index: 10;
+    border-bottom: 2px solid #004E32;
+}
+
+#navegationMenu ul {
+    list-style: none;
+    margin: 0;
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+#navegationMenu li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+#navegationMenu li a:hover {
+    color: #333;
+}
+
+
+/* ======= MAIN ======= */
+
+main {
+    background-color: #D9E2E1;
+    text-align: center;
+    padding: 50px 20px;
+    min-height: 200vh;
+    /* fuerza scroll para probar sticky */
+}
+
+main h1 {
+    color: #00754A;
+}
+
+main h2 {
+    color: #00754A;
+}
+
+
+/*Logica de las tarjetas*/
+
+#SeccionTarjetas {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.tarjeta {
+    width: 250px;
+    /* ancho fijo o relativo */
+    background-color: #fff;
+    /* fondo blanco */
+    border: 1px solid #ddd;
+    /* borde ligero */
+    border-radius: 8px;
+    /* esquinas redondeadas */
+    overflow: hidden;
+    /* evita que la imagen sobresalga */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    /* sombra suave */
+    margin: 15px;
+    text-align: center;
+    /* centra el texto */
+    transition: transform 0.3s;
+    /* efecto hover */
+}
+
+.tarjeta img {
+    width: 100%;
+    /* ocupa todo el ancho de la tarjeta */
+    height: auto;
+    /* mantiene proporción */
+}
+
+.tarjeta h3 {
+    margin: 10px 0 5px 0;
+    font-size: 1.2rem;
+    color: #00754A;
+    /* ejemplo de color corporativo */
+}
+
+.tarjeta p {
+    margin: 0 10px 15px 10px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+
+/* efecto hover */
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+
+/* botón añadir al carrito*/
+
+.tarjeta input {
+    margin-bottom: 10px;
+    color: #046340;
+    background-color: rgb(237, 168, 40);
+    border-radius: 30px;
+}
+
+.tarjeta input:hover {
+    color: white;
+    background: rgba(35, 35, 142, 0.363);
+}
+
+
+/* ======= FOOTER ======= */
+
+footer {
+    background-color: #004E32;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+#mis-redes-sociales img {
+    width: 40px;
+    margin: 10px;
+}

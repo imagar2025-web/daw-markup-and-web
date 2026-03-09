@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* Con las agrupaciones podemos anidar opciones para editar los estilos de varias etiquetas
+        ,clases o id's de la página*/
+        
+        h1,
+        h2,
+        .cabecera {
+            /*codigo....*/
+            color: green;
+        }
+        
+        #ide {
+            color: blue;
+        }
+        /*En css podemos especificar todo lo que queramos gracias a los anidamientos. Los 
+        anidamientos van de los mas general a lo mas específico para ser definidos 
+        */
+        
+        h1 i b {
+            color: brown;
+        }
+        /*Aplicara los estilos al que tenga mas cercana la información dentro del documento html
+        simepre prevalece las estructuras mas especifícadas*/
+        
+        h1 i {
+            color: aliceblue;
+        }
+        
+        h1 b {
+            color: blue;
+        }
+        /*Podemos especifícar un orden de los hijos de como se estructura en el html las etiquetas*/
+        
+        h1>a {
+            color: violet;
+        }
+        /*Con el simbolo + podemos especificar para etiquetas que se encuentren cerca*/
+        
+        a+h2 {
+            color: darkgoldenrod;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- empleo de varias etiquetas para un mismo estilo -->
+    <h1>sin</h1>
+    <h2>sin</h2>
+    <h3>sin</h3>
+    <h1 class="cabecera">Soy una clase</h1>
+    <h2 id="ide">Soy un id</h2>
+
+    <!-- Ejemplo de la estructura de específicacion -->
+    <h1><i><b>Soy un skibidy especifico </b></i></h1>
+    <!-- Estructura especifica-->
+    <h1><a href="Agrupaciones.html">Soy una estructura de hijos especificada en el css</a></h1>
+    <!-- Estructura invertida -->
+    <a href="Agrupaciones.html">
+        <h1>Estructura invertida</h1>
+
+    </a>
+    <!-- Etiquetas cercanas -->
+    <h2><a href="">Orden h2 y a</a></h2>
+    <a href="">
+        <h2>Orden a y h2</h2>
+    </a>
+    <h2>Esto es un h2 despues de un esitlo a+h2</h2>
+
+</body>
+
+</html>

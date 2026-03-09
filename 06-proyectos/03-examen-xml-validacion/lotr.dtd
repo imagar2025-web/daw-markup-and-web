@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!ELEMENT lotr (regiones,magos)>
+    <!ELEMENT regiones (lugar+)>
+        <!ELEMENT lugar (nombre,((ubicacion,habitantes)|(habitantes,ubicacion)),(clima|tiempo),personajesIlustres,esperanzaVida?)>
+            <!ELEMENT nombre (#PCDATA)>
+            <!ELEMENT ubicacion (#PCDATA)>
+            <!ELEMENT habitantes (#PCDATA)>
+            <!ELEMENT clima (#PCDATA)>
+            <!ELEMENT tiempo (#PCDATA)>
+            <!ELEMENT personajesIlustres (nombre+)>
+            <!ELEMENT esperanzaVida (#PCDATA)>
+    <!ELEMENT magos (istar+)>
+        <!ELEMENT istar (alinacion,nombreAlternativos,(objetosDelBien|objetosDelMal),lugarFavorito)>
+            <!ELEMENT alinacion (#PCDATA)>
+            <!ELEMENT nombreAlternativos (otroNombre+)>
+                <!ELEMENT otroNombre (#PCDATA)>
+            <!ELEMENT objetosDelBien (paraMagia,paraAtaque)>
+                <!ELEMENT paraMagia (#PCDATA)>
+                <!ELEMENT paraAtaque (#PCDATA)>
+            <!ELEMENT objetosDelMal (principal,secundario+)>
+                <!ELEMENT principal (#PCDATA)>
+                <!ELEMENT secundario (#PCDATA)>
+            <!ELEMENT lugarFavorito (#PCDATA)>
+
+
+<!ATTLIST lugar id ID #REQUIRED>            
+    <!ATTLIST habitantes tipo CDATA #IMPLIED>            
+
+<!ATTLIST istar nombreIstar CDATA #REQUIRED>
+    <!ATTLIST lugarFavorito codigo IDREF #IMPLIED> 
+                
+            
+        
+            
+    

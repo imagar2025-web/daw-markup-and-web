@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/html.html to edit this template
+-->
+<html>
+    <head>
+        <title>TODO supply a title</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script type="text/javascript">
+            var misAlumnos = new Array("Pedro","Juan","Diego");
+            function mostrarAlumnos(){
+                for (var i = 0; i < misAlumnos.length; i++) {
+                    alert(misAlumnos[i]);
+                }
+            }
+            mostrarAlumnos();
+            function calculoFactorial(){
+                var tam=prompt("Introduce un numero");
+                    let facto=1;
+                    for (var i = tam; i > 1; i--) {
+                        facto*=i;
+                    }
+                    alert(facto);
+                
+                
+            }
+            calculoFactorial();
+            function ejer3(){
+                let frase =prompt("Introduce una frase");
+                let palabras= frase.split(" ");
+                alert("Numero de palabras: " + palabras.length);
+                alert("Primera palabra: " + palabras[0]);
+                alert("Ultima: " + palabras[palabras.length-1]);
+                alert("Palabras en orden inverso: " + palabras.reverse().join(", "));
+                alert("Palabras ordenadas " +palabras.sort().join(", "));
+                alert("Palabras ordenadas invertido " +palabras.sort().reverse().join(", "));
+                
+            }
+            ejer3();
+            function ejer4(){
+                array=new Array(1,3,5,7,9);
+                var miNum= prompt("Introduce un numero para ver si esta contenido");
+                var encontrado=false;
+                for (var i = 0; i < array.length; i++) {
+                    if (array[1] === miNum) {
+                        encontrado=true;
+                    }
+                }   
+                if (encontrado===true) {
+                    alert("El nuemro ya esta en el array");
+                }else{
+                    if(miNum<=9 || miNum>=0){
+                        array.push(miNum);
+                        alert("Se añadio " + miNum + " a la posicion " + misAlumnos.length + " de la lista");
+                    }
+                }
+            }
+            ejer4();
+        </script>
+    </head>
+    <body>
+        <div>TODO write content</div>
+    </body>
+</html>

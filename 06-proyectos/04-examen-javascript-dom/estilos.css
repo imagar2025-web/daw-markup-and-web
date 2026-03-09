@@ -1,0 +1,32 @@
+
+.cuadrado{
+    height: 200px;
+    width: 200px;
+    border: solid 1px black;
+    margin: 30px;
+}
+
+#capaSuperior{
+    height:250px;
+}
+
+#capaInferior{
+    margin-top: 20px;
+    height: 250px;
+}
+
+#c1{
+    float: left;
+}
+
+#c2{
+    float: left;
+}
+
+#c3{
+    float: left;
+}
+
+#c4{
+    float: left;
+}

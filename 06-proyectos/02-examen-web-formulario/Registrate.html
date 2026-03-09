@@ -1,0 +1,58 @@
+<html>
+    <head>
+        <title>TODO supply a title</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="EstilosFormulario.css"/>
+    </head>
+    <body>
+        <h1><a href="index.html">Vuelta al inicio</a></h1>
+        <form>
+            
+            Nombre: <input type="text" name="Nombre"><br> 
+            Apellido: <input type="text" name="Apellido"><br>
+            Edad: <input type="range">18<br>
+            <hr>
+            Nombre De Usuario: <input type="text" name="DatosDeUsuario"><br>
+            Pasword: <input type="password" name="Contraseña"> Confrimar Password <input type="password" name="Confirmacion">
+            <hr>
+            <label for="Cuentas">Tipo De Usuario:</label>
+                <select id="TipoCuenta" name="Cuenta">
+                <option value="Profesional">Empresa</option>
+                <option value="Personal">Personal</option>
+                </select>
+            <br>
+            <label for="pago">Tipo De Pago:</label>
+                <select id="metodo" name="pago">
+                <option value="credito">Visa</option>
+                <option value="credito">MasterCard</option>
+                <option value="pay">Paypal</option>
+                </select>
+            <br>
+            Numero de la tarjeta: <input type="text" name="numeroTarjeta">
+            <hr>
+            <h2>Estaría interesado en recibir información de los siguientes productos</h2>
+            <input type="checkbox" name="Producto" value="1"/>Artesania antigua
+            <input type="checkbox" name="Producto" value="2"/>Joyeria etnica
+            <input type="checkbox" name="Producto" value="3"/>Productos de oro
+            <input type="checkbox" name="Producto" value="4"/>Productos de plata<br>
+            <input type="checkbox" name="Producto" value="5"/>Productos ecologicos
+            <input type="checkbox" name="Producto" value="6"/>Esencias naturales
+            <input type="checkbox" name="Producto" value="7"/>Productos de belleza
+            <input type="checkbox" name="Producto" value="8"/>Cerveza artesanal<br>
+            <input type="checkbox" name="Producto" value="9"/>Instrumentos musicales
+            <input type="checkbox" name="Producto" value="10"/>Textil para vestir
+            <input type="checkbox" name="Producto" value="11"/>Complementos de moda
+            <input type="checkbox" name="Producto" value="12"/>Textil para el hogar
+            <hr>
+            <h2>Comentario:</h2>
+            <textarea name="infoUser" rows="10" cols="200"></textarea>
+            <hr>
+            <h2>Revise sus datos antes De confirmar</h2><br>
+            <input type="submit" name="Enviar" value="Enviar"/>
+            <input type="submit" name="Enviar" value="Cancelar"/>
+            
+            
+        </form>
+    </body>
+</html>

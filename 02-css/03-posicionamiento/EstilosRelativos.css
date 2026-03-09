@@ -1,0 +1,15 @@
+#cabecera{
+    min-height:100px;
+    background-color: beige;
+    border: solid black 1px;
+    width: 75%;
+    float: left;
+}
+#cuerpo{
+    min-height:100px;
+    background-color: buttonshadow;
+    border: solid black 1px;
+    width: 10%; 
+    float: left;
+    margin-left:20px;
+}

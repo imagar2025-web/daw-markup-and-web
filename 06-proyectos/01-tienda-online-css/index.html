@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Corte Inglés Albujía</title>
+    <!--  <link rel="stylesheet" href="estilos.css"> -->
+    <style>
+        /* ======= RESETEO BÁSICO ======= */
+        
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            width: auto;
+            height: auto;
+        }
+        /* ======= HEADER SUPERIOR ======= */
+        
+        #top_header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 20px;
+            background-color: rgb(198, 197, 197);
+            border-bottom: 2px solid #00754A;
+        }
+        
+        #top_header img {
+            width: 120px;
+            height: auto;
+        }
+        
+        #top_header h1 {
+            color: rgb(5, 112, 5);
+            font-size: 1.8em;
+        }
+        /* ======= MENÚ DE NAVEGACIÓN ======= */
+        
+        #navegationMenu {
+            position: sticky;
+            top: 0;
+            background-color: rgb(58, 177, 58);
+            z-index: 10;
+            border-bottom: 2px solid #004E32;
+        }
+        
+        #navegationMenu ul {
+            list-style: none;
+            margin: 0;
+            padding: 10px 0;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+        }
+        
+        #navegationMenu li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        
+        #navegationMenu li a:hover {
+            color: #333;
+        }
+        /* ======= MAIN ======= */
+        
+        main {
+            background-color: #D9E2E1;
+            text-align: center;
+            padding: 50px 20px;
+            min-height: 200vh;
+        }
+        
+        main h1 {
+            color: #00754A;
+        }
+        
+        main h2 {
+            color: #00754A;
+        }
+        /*Logica de las tarjetas*/
+        
+        #SeccionTarjetas {
+            display: flex;
+            flex-wrap: wrap;
+        }
+        
+        #SeccionTarjetas h1 {
+            flex-basis: 100%;
+        }
+        
+        .tarjeta {
+            width: 250px;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            margin: 15px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        
+        .tarjeta img {
+            width: 100%;
+            height: auto;
+        }
+        
+        .tarjeta h3 {
+            margin: 10px 0 5px 0;
+            font-size: 1.2rem;
+            color: #00754A;
+        }
+        
+        .tarjeta p {
+            margin: 0 10px 15px 10px;
+            font-size: 0.9rem;
+            color: #555;
+        }
+        
+        .tarjeta:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .tarjeta input {
+            margin-bottom: 10px;
+            color: #046340;
+            background-color: rgb(237, 168, 40);
+            border-radius: 30px;
+        }
+        
+        .tarjeta input:hover {
+            color: white;
+            background: rgba(35, 35, 142, 0.363);
+        }
+        /* ======= FOOTER ======= */
+        
+        footer {
+            background-color: #004E32;
+            color: white;
+            text-align: center;
+            padding: 20px 10px;
+        }
+        
+        footer p {
+            margin: 5px 0;
+        }
+        
+        #mis-redes-sociales img {
+            width: 40px;
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div id="top_header">
+            <!-- Imagen para volver a la pagina principal de la web -->
+            <a href="index.html">
+                <img src="img/HERO-IMAGE-EL-CORTE-INGLES.png" alt="Logo">
+            </a>
+            <h1>EL CORTE INGLÉS ALBUJÍA</h1>
+        </div>
+
+
+    </header>
+    <nav id="navegationMenu">
+        <ul>
+            <li><a href="#Juguetes">Juguetes</a></li>
+            <li><a href="#Supermercado">Supermercado</a></li>
+            <li><a href="#thecnology">Tecnología</a></li>
+            <li><a href="#clothing">Ropa</a></li>
+            <li><a href="#perfum">Droguería</a></li>
+            <li><a href="#gaming">Gaming</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2>Bienvenido a la copia del Corte Inglés </h2>
+        <p>Desplázate hacia abajo para ver cómo el menú se queda fijo arriba.</p>
+        <br><br><br><br><br><br><br><br><br><br>
+        <p>Contenido extra...</p>
+        <br><br><br><br><br><br><br><br><br><br>
+        <p>Más contenido...</p>
+        <div id="SeccionTarjetas">
+            <div class="tarjeta">
+                <img src="img/Categorias/Fondo/Juguetes-category.avif" alt="Juguetes">
+                <h3>Juguetes</h3>
+                <p>LLena de ilusión a tus niños con nuestros Juguetes.</p>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/Fondo/supermercado.jpg" alt="Supermercado">
+                <h3>Supermercado</h3>
+                <p>Abastece tu nevera con los mejores productos.</p>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/Fondo/Tienda_Tecnologia.webp" alt="Tecnología">
+                <h3>Tecnología</h3>
+                <p>Alta Tecnología.</p>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/Fondo/ropa.jpg" alt="Ropa">
+                <h3>Ropa</h3>
+                <p>Viste con clase y elegancía, no vistas como un pobre.</p>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/Fondo/perfumeria-nadia_velazquez.jpg" alt="Droguería">
+                <h3>Perfumeria</h3>
+                <p>Deja de olor a cloaca con nuestros producto.</p>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/Fondo/game_Storejpg.jpg" alt="Gaming">
+                <h3>Videojuegos</h3>
+                <p>Videojuegos de todas las plataformas.</p>
+            </div>
+
+
+
+            <h1 id="Juguetes">Juguetes:</h1>
+
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/juguetes/cocina.webp" alt="cocina">
+                <h3>cocina</h3>
+                <p>60,99.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/juguetes/nancy.jpg" alt="nancy">
+                <h3>nancy</h3>
+                <p>14,99$.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/juguetes/nerf.webp" alt="nerf">
+                <h3>nerf Elite 2.0</h3>
+                <p>60$.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/juguetes/playmobil.webp" alt="playmobil">
+                <h3>playmobil</h3>
+                <p>4$.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/juguetes/terreneitor.jpg" alt="terreneitor">
+                <h3>terreneitor</h3>
+                <p>69,99$.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/juguetes/woody.webp" alt="woody">
+                <h3>woody</h3>
+                <p>45$</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+
+            <h1 id="Supermercado">Supermercado:</h1>
+
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/supermercado/laBendicion.jpg" alt="laBendicion">
+                <h3>Monster Blanca</h3>
+                <p>100$.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/supermercado/chocoflakes.webp" alt="chocoflakes">
+                <h3>chocoflakes</h3>
+                <p>3,40$.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/supermercado/detergente.webp" alt="detergente">
+                <h3>detergente</h3>
+                <p>1,5$.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/supermercado/papel.webp" alt="papel">
+                <h3>Papel de cocina</h3>
+                <p>1,2$.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/supermercado/ruflesJamon_Historia_De_Espa.jpg" alt="ruflesJamon">
+                <h3>ruflesJamon</h3>
+                <p>Incalculable.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/supermercado/tomatePera.jpg" alt="tomate">
+                <h3>tomate Pera</h3>
+                <p>3,10$/kg</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+
+            <h1 id="thecnology">Tecnología:</h1>
+
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/tecnologia/macbook.jpg" alt="macbook">
+                <h3>macbook </h3>
+                <p>2000.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/tecnologia/refrigeracion_Liquida.jpg" alt="refrigeracion_Liquida">
+                <h3>Liquida</h3>
+                <p>80$.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/tecnologia/tarjeta_grafica.jpg" alt="tarjeta_grafica">
+                <h3>Tarjeta grafíca</h3>
+                <p>750$.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/tecnologia/torrePC.jpg" alt="torrePC">
+                <h3>torrePC</h3>
+                <p>110$.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/tecnologia/altavoces.jpg" alt="altavoces">
+                <h3>altavoces</h3>
+                <p>15,99$.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/tecnologia/samsungg  Galaxy S25.jpg" alt="samsungg">
+                <h3>samsung Galaxy S25</h3>
+                <p>600$</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+
+            <h1 id="clothing">Ropa:</h1>
+
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/ropa/descarga.jpeg" alt="rayas">
+                <h3>Camiseta de rayas </h3>
+                <p>25,99.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/ropa/images.jpeg" alt="Americana">
+                <h3>Americana</h3>
+                <p>80$.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/ropa/Jersey_Punto.jpeg" alt="Jersey_Punto">
+                <h3>Jersey de punto</h3>
+                <p>60$.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/ropa/pantalones_chinos.jpeg" alt="chinos">
+                <h3>Pantalones chinos</h3>
+                <p>50$.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/ropa/mocasines.jpeg" alt="Mocasines">
+                <h3>Mocasines</h3>
+                <p>69,99$.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/ropa/cinturon.webp" alt="cinturon">
+                <h3>cinturon de cuero</h3>
+                <p>12$</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+
+            <h1 id="perfum">Perfumeria:</h1>
+
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/perfumeria/Intense_giorgio_armani.jpg" alt="Intense_giorgio_armani">
+                <h3>Intense giorgio armani </h3>
+                <p>60$</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/perfumeria/invictus_hombre.jpg" alt="invictus">
+                <h3>invictus</h3>
+                <p>80$.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/perfumeria/jeanpaul.jpg" alt="jeanpaul">
+                <h3>Jean paul</h3>
+                <p>70$.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/perfumeria/Prada.webp" alt="Prada">
+                <h3>Prada</h3>
+                <p>47,89$.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/perfumeria/Mujer_Yves_Saint_Laurent.avif" alt="Yves_Saint_Laurent">
+                <h3>Yves Saint Laurent</h3>
+                <p>80,77$.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/perfumeria/clavin_klein_one.avif" alt="clavin_klein_one">
+                <h3>clavin klein one</h3>
+                <p>78,46$</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+
+            <h1 id="gaming">VideoJuegos:</h1>
+
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/videojuegos/callOfDuty.jpeg" alt="rayas">
+                <h3>Call of duty black ops III </h3>
+                <p>60$.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/videojuegos/cascos_corsair.jpeg" alt="Americana">
+                <h3>cascos_corsair</h3>
+                <p>80$.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/videojuegos/MandoPS5.jpeg" alt="Jersey_Punto">
+                <h3>Mando ps5</h3>
+                <p>80$.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/videojuegos/Minecraft_Juego.webp" alt="chinos">
+                <h3>MInecraft</h3>
+                <p>43,80$.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/videojuegos/mando_carreras.webp" alt="Mocasines">
+                <h3>Mando de carreras</h3>
+                <p>1500$.</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+            <div class="tarjeta">
+                <img src="img/Categorias/producto/videojuegos/xbox_Series_X.webp" alt="cinturon">
+                <h3>cinturon de cuero</h3>
+                <p>600$</p>
+                <form action="" method="get">
+                    <input type="submit" value="Añadir al carrito">
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Teléfono: +34 343 326 323</p>
+        <p>Correo: corteInglesDelChino@gmail.com</p>
+        <div id="mis-redes-sociales">
+            <a href="https://www.facebook.com/elcorteingles"><img src="img/redes-sociales/logo-facebool.png" alt="Facebook"></a>
+            <a href="https://www.instagram.com/elcorteingles/?hl=es"><img src="img/redes-sociales/logo-insta.png" alt="Instagram" height="40px" width="60px"></a>
+        </div>
+    </footer>
+</body>
+
+</html>

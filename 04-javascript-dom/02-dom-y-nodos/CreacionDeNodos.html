@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/html.html to edit this template
+-->
+<html>
+    <head>
+        <title>TODO supply a title</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script>
+            function addNodo(hijo) {
+    // Obtener la lista por su ID
+    let lista = document.getElementById("lista");
+    
+    // Crear un nuevo elemento de lista (li)
+    let nuevoElemento = document.createElement("li");
+    
+    // Agregar el nodo de texto al elemento de lista
+    nuevoElemento.appendChild(document.createTextNode(hijo));
+    
+    // Agregar el nuevo elemento a la lista existente
+    lista.appendChild(nuevoElemento);
+}
+
+        </script>
+    </head>
+    <body>
+<ul id="lista">
+<li> Elemento de la lista</li>
+<li> Elemento de la lista</li>
+</ul>
+<p>
+<input type="button" onclick="addNodo()" value="Añadir Nodo" />
+</p>
+
+    </body>
+</html>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!ELEMENT contrato (clausulas+,epilogo)>
+    <!ELEMENT clausulas (clausula+)>
+        <!ELEMENT clausula (epigrafes)>
+            <!ELEMENT epigrafes (epigrafe+)>
+                <!ELEMENT epigrafe (desarrollo)>
+                    <!ELEMENT desarrollo (#PCDATA)>
+    <!ELEMENT epilogo (#PCDATA)>    
+    

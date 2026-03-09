@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<mail xmls:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                xsi:noNamespaceSchemalLocation="Ejemplo34.xsd">
+    <de></de>
+    <para></para>
+    <copia></copia>
+    <copiaOculta></copiaOculta>
+    <asunto></asunto>
+    <cuerpo></cuerpo>
+</mail>

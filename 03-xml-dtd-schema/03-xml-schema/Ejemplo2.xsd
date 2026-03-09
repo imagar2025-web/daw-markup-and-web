@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/XML/XmlSchema.xsd to edit this template
+-->
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" >
+    <xs:element name="mail">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="de" type="xs:String"/>
+                <xs:element name="para" type="xs:String"/>
+                <xs:element name="copia" type="xs:String"/>
+                <xs:element name="copiaOculta" type="xs:String"/>
+                <xs:element name="asunto" type="xs:String"/>
+                <xs:element name="cuerpo" type="xs:String"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

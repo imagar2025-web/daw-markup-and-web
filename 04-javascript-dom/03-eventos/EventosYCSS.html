@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/html.html to edit this template
+-->
+<html>
+    <head>
+        <title>TODO supply a title</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script>
+            function ocultadorContenido(id){
+                var hiperenlace= document.getElementById(id);
+                var elParrafoObjeticco= document.getElementById("parrafo"+id);
+                if (elParrafoObjeticco.style.display == "" || elParrafoObjeticco.style.display == "block") {
+                    elParrafoObjeticco.style.display = "none";
+                    hiperenlace.innerHTML="Mostrar parrafo";
+                }else{
+                    elParrafoObjeticco.style.display = "block";
+                    hiperenlace.innerHTML="Ocualtar parrafo";
+                }    
+            };
+            window.onload = function(){
+                var misenlaces=document.getElementsByTagName("a");
+                for (var i = 0;  i < document.getElementsByTagName("a").length+1; i++) {
+                    document.getElementById(i+1).onclick=function(){ocultadorContenido(this.id);};
+                }
+                
+                //document.getElementById("1").onclick=function(){ ocultadorContenido(this.id);};
+                //document.getElementById("2").onclick=function(){ ocultadorContenido(this.id);};
+                //document.getElementById("3").onclick=function(){ ocultadorContenido(this.id);};
+                
+            };
+        </script>
+    </head>
+    <body>
+        <div>
+            <p id="parrafo1">Contenido del parrafo 1</p>
+            <a id="1" href="#">Ocultar contenido</a>
+        </div>
+        <div>
+            <p id="parrafo2">Contenido del parrafo 2</p>
+            <a id="2" href="#">Ocultar contenido</a>
+        </div>
+        <div>
+            <p id="parrafo3">Contenido del parrafo 3</p>
+            <a id="3" href="#">Ocultar contenido</a>
+        </div>
+    </body>
+</html>

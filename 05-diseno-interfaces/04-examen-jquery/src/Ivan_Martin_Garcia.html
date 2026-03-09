@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="multimedia/jquery-3.7.1.min.js"></script>
+    <script src="scripts.js"></script>
+    <script>
+        $("BODY").text
+    </script>
+</head>
+
+<body>
+    <header>
+        <h1>Gran final SuperCopa</h1>
+        <img src="multimedia/LogoSupercopa.jpg" alt="logo">
+        <button type="button" id="tema">Cambiar de tema</button>
+    </header>
+    <main>
+        <section class="equipos">
+            <h2 id="equipo1">Atletico del madrid</h2>
+            <div class="contenido">
+                <img src="multimedia/Equipo1.png">
+                <video src="multimedia/Equipo1.mp4" controls></video>
+                <audio src="multimedia/Equipo1.mp3" controls></audio>
+            </div>
+        </section>
+        <section class="equipos">
+            <h2>Real madrid</h2>
+            <div class="contenido">
+                <img src="multimedia/Equipo2.png">
+                <video src="multimedia/Equipo2.mp4" controls></video>
+                <audio src="multimedia/Equipo2.mp3" controls></audio>
+            </div>
+        </section>
+        <section class="equipos">
+            <h2>Barcelona FC</h2>
+            <div class="contenido">
+                <img src="multimedia/Equipo3.png">
+                <video src="multimedia/Equipo3.mp4" controls></video>
+                <audio src="multimedia/Equipo3.mp3" controls></audio>
+            </div>
+        </section>
+        <section class="equipos">
+            <h2>Atleti de bilbao</h2>
+            <div class="contenido">
+                <img src="multimedia/Equipo4.png">
+                <video src="multimedia/Equipo4.mp4" controls></video>
+                <audio src="multimedia/Equipo4.mp3" controls></audio>
+            </div>
+        </section>
+        <section>
+            <h2>Gestion del Cuadro</h2>
+            <p id="primero">Semi final 1: <b>Equipo 1 vs Equipo 2</b> |res: </p>
+            <p id="segundo">Semi final 2: <b>Equipo 3 vs Equipo 4</b> |res:</p>
+            <p id="final">final: <b>Ganador 1 vs Ganador 2</b> |res:</p>
+            <h2 id="proximoCampeon:">PROXIMAMENTE CAMPEÓN</h2>
+        </section>
+        <section>
+            <input type="text" id="text">
+            <button type="button" id="act1">Actualizar nombre Equipo 1</button>
+            <button type="button" id="def1">Definir Semifinal 1</button>
+            <button type="button" id="rest1">Poner resultado semifinal 1</button>
+            <button type="button" id="def2">Definir semifinal 2</button>
+            <button type="button" id="rest2">Poner resultado semifinal 2</button>
+            <button type="button" id="defF">Deifnir la final</button>
+            <button type="button" id="restF">Resultado final</button>
+            <button type="button" id="campeon">Proclamar campeon: </button>
+        </section>
+    </main>
+    <footer>
+        <p>Ies domenico scarlatti:</p>
+        <p>Telefono: 441515 5151</p>
+        <p>correo@inventado.com</p>
+    </footer>
+</body>
+
+</html>

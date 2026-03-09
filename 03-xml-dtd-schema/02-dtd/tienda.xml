@@ -1,0 +1,76 @@
+<tienda>
+    <consola nombre="ps4" id="id_001">
+        <juego id="id_0123" idref="id_001">
+            <nombre>FIFA</nombre>
+            <precio moneda="€">70</precio>
+            <descripcion>Juego de futbol con gráficos realistas</descripcion>
+        </juego>
+        <juego id="id_0124" idref="id_001">
+            <nombre>Last of Us</nombre>
+            <precio>80</precio>
+            <descripcion>Aventura apocalíptica zombie</descripcion>
+            <idioma>Inglés</idioma>
+        </juego>
+        <accesorio tipo="mando" idref="id_001">
+            <nombre>DualShock</nombre>
+            <precio moneda="$">45</precio>
+            <validoPara>todo</validoPara>
+        </accesorio>
+        <accesorio tipo="3D" idref="id_001">
+            <nombre>Gafas Oculus</nombre>
+            <precio moneda="Euros">600</precio>
+            <validoPara>juegos, etc.</validoPara>
+        </accesorio>        
+    </consola>
+
+    <consola nombre="wii" id="id_002">
+        <juego id="id_773" idref="id_002">
+            <precio moneda="Yen">6400</precio>
+            <nombre>The Legend of Zelda</nombre>
+            <descripcion>Link intentando salvar a la princesa</descripcion>
+            <descuento>5%</descuento>
+        </juego>
+        <juego id="id_799" idref="id_002">
+            <precio>30</precio>
+            <nombre>Super Mario Galaxy</nombre>
+            <descripcion>La vuelta del mejor plataformas</descripcion>
+        </juego>
+        <accesorio idref="id_002">
+            <nombre>Wii Fit</nombre>
+            <precio moneda="$">35</precio>
+            <validoPara>Wii Sport</validoPara>
+        </accesorio>           
+    </consola>
+
+    <consola nombre="xbox one" id="id_003">
+        <juego id="id_123" idref="id_003">
+            <precio moneda="Euro">65</precio>
+            <nombre>Gears of War</nombre>
+            <descripcion>Disparos épicos</descripcion>
+            <descuento>5%</descuento>
+        </juego>
+        <juego id="id_456" idref="id_003">
+            <nombre>Skyrim</nombre>
+            <precio>45</precio>
+            <descripcion>Juego de rol ambientado en la edad media con fantasía, encarnando a un cazador de dragones</descripcion>
+        </juego>     
+    </consola>
+
+    <consola nombre="Nintendo Switch" id="id_005">
+        <juego id="id_901" idref="id_005">
+            <nombre>Mario Kart 8 Deluxe</nombre>
+            <precio moneda="€">50</precio>
+            <descripcion>Compite en carreras con los personajes clásicos de Nintendo</descripcion>
+        </juego>
+        <juego id="id_902" idref="id_005">
+            <nombre>Animal Crossing: New Horizons</nombre>
+            <precio moneda="€">55</precio>
+            <descripcion>Construye tu isla y personaliza tu mundo en este simulador de vida</descripcion>
+        </juego>
+        <accesorio tipo="mando" idref="id_005">
+            <nombre>Joy-Con</nombre>
+            <precio moneda="€">80</precio>
+            <validoPara>Todos los juegos de Nintendo Switch</validoPara>
+        </accesorio>
+    </consola>
+</tienda>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1.roja{color: red;}
+        h1.azul{color: blue;}
+        H1.verde{color: green;}
+        /*Asignación general de estilos a una clase*/
+        .roja{size: 10cm;}
+        /* CUIDADO si añadimos un punto y coma al final de un estilo se saltara la siguiente
+        línea de ejecución*/
+
+        /*Para cambiar todos los atributos podemos acceder al elemento body del html*/
+        body{background-color: aquamarine;}
+        /*Si solo debemos aplicarlo a un elemento para ellos hemos de usar id
+            Su uso habitual es para nombrar bloques grandes de nuestra página web*/
+        #naranja{color: orange;}
+    </style>
+</head>
+<body>
+    <!-- En los style y en html no hay diferenciacion de mayúsculas y minusculas -->
+    <h1 class="roja">SOY UN H1 ROJO</h1>
+    <H1 class="azul">SOY UN H1 AZUL</H1>
+    <H1 class="verde">SOY UN H1 EN VERDE</H1>   
+    <h2 id="naranja">SOY UN H2 NARANJA MEDIANTE ID</h2>
+</body>
+</html>

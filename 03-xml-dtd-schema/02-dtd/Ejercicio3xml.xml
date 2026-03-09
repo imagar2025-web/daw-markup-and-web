@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/XML/XMLDocument.xml to edit this template
+-->
+
+<!DOCTYPE contrato SYSTEM 'Ejercicio3.dtd' >
+
+
+<contrato>
+    <clausulas>
+        <clausula>
+            <epigrafes>
+                <epigrafe>
+                    <desarrollo></desarrollo>
+                </epigrafe>
+                <epigrafe>
+                    <desarrollo></desarrollo>
+                </epigrafe>
+            </epigrafes>
+        </clausula>
+        <clausula>
+            <epigrafes>
+                <epigrafe>
+                    <desarrollo></desarrollo>
+                </epigrafe>
+                <epigrafe>
+                    <desarrollo></desarrollo>
+                </epigrafe>
+            </epigrafes>
+        </clausula>
+    </clausulas>
+    <epilogo></epilogo>
+</contrato>
+

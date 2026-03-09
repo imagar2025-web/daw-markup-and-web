@@ -1,0 +1,112 @@
+body{
+    font-family: Verdana, Arial, Georgia;
+    background-color: #90305A;
+    color: #90305A;
+    margin: 0px;
+    padding: 0px;
+    
+}
+ul{
+    list-style: none;
+}
+a{
+    color: white;
+}
+
+#cabecera{
+    width: 100%;
+    background-size: 100% 100%;
+    background-image: url(Imagenes/AkatsukiHeader.webp);
+    background-repeat: no-repeat;
+    height: 20%;
+    border: 1px black solid;
+}
+#menuDeNavegacion{
+    height: 5%;
+    background-color: black;
+    color: white;
+    display: flex;
+    position: absolute;
+    width: 100%;
+    padding-bottom: 10px;
+    
+}
+#menuPadre{
+    display: flex;
+    flex-direction: row;
+    margin-right: 100px;
+    text-align: center;
+    position: relative;
+    left: 400px;
+}
+#menuPadre li{
+    margin-right: 100px;
+}
+#padreDelSubmenu :hover{
+    margin: 0px;
+
+}
+#padreDelSubmenu:hover #submenu{
+    display: flex;
+    flex-direction: column; 
+        
+}
+#submenu{
+    display: none;
+}
+#cuerpo{
+    height: 70%;
+    background-color: orange;
+    width: 100%;
+}
+#main{
+    float: left;
+    width: 69%;
+    height: 100%;
+    border: 1px black solid;
+    background-color: blue;
+    overflow: scroll;
+}
+#barraVertical{
+    
+    float: left;
+    min-height: 30%;
+    max-height: 30%;
+    width: 30%;
+    min-height: 100%;
+    height: 100%;
+    border: 1px solid black;
+    background-color: red;
+    padding-left: 12px;
+    
+}
+.contenedor{
+    
+    margin-top: 30px;
+    margin-right: 20px;
+    margin-left: 30%;
+    max-height: 130px;
+    max-width: 150px;
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+}
+.contenedor img{
+    height: 100%;
+    width: 100%;
+}
+#pieDePagina{
+    height: 10%;
+    width: 100%;
+    background-color:green; 
+    text-align: center;
+}
+#logoInsta{
+    position: fixed;
+    top: 100px;
+    right: 0px;
+    margin-right: 10px;
+    max-width: 50px;
+    max-height: 50px;
+}
+

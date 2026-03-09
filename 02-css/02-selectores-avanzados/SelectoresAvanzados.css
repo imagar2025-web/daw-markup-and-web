@@ -1,0 +1,31 @@
+/*Afecta a todos los que esten contenidos*/
+#SelectoresDescendentes p{
+    color: blue;
+}
+/*Solo afecta a los hijos directos*/
+#SelectoresHijos>p{
+    color: greenyellow;
+}
+p[id="SelectorAtributos"]{
+    color: purple;
+}
+p+p{
+    color: yellow;
+}
+
+h2{
+    color: red;
+}
+body{
+    text-align: center;
+}
+div:first-child{
+    min-height: 100px;
+    min-width: 100px;
+}
+a:link{color: purple;}
+a:visited{color: green;}
+#hover:hover{
+    color: blue;
+    size: 100px;
+}

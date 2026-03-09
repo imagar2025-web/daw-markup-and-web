@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objetos Multimedia</title>
+
+    <style>
+        img {
+            width: 150px;
+            height: 150px;
+        }
+        /* Contenedor principal */
+        
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            /* 2 columnas iguales */
+            gap: 30px;
+            padding: 20px;
+        }
+        
+        .section {
+            background: #f3f3f3;
+            padding: 20px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Objetos Multimedia</h1>
+    </header>
+
+    <h1>Elementos de img</h1>
+
+    <div class="grid-container">
+        <!-- COLUMNA 1 -->
+        <div class="section">
+            <h2>Mapas de bits</h2>
+            <p>Formato: JPG</p>
+            <img src="Static/img/Gym_JPG.jpg" alt="formatoJPG">
+
+            <p>Formato: PNG</p>
+            <img src="Static/img/Gym_PNG.png" alt="formatoPNG">
+
+            <p>Formato: GIF</p>
+            <img src="Static/img/Gym_GIF.gif" alt="formatoGIF">
+        </div>
+
+        <!-- COLUMNA 2 -->
+        <div class="section">
+            <h2>Imágenes vectoriales</h2>
+            <p>Formato: SVG</p>
+            <img src="Static/img/Gym_SVG.svg" alt="FormatoSVG">
+
+            <p>Formato: ICO</p>
+            <img src="Static/img/Gym_ICO.ico" alt="formatoICO">
+
+            <p>Formato: AVIF</p>
+            <img src="Static/img/Gym_AVIF.avif" alt="formatoAVIF">
+        </div>
+        <div class="section">
+            <h2>Archivos de Audio</h2>
+
+            <p>Formato: AAC</p>
+            <audio controls>
+                <source src="Static/audio/steady-ready-go-music-for-video-111413.aac" type="audio/aac">
+            </audio>
+
+            <p>Formato: MP3</p>
+            <audio controls>
+                <source src="Static/audio/steady-ready-go-music-for-video-111413.mp3" type="audio/mp3">
+            </audio>
+
+            <p>Formato: OGG</p>
+            <audio controls>
+                <source src="Static/audio/steady-ready-go-music-for-video-111413.ogg" type="audio/ogg">
+            </audio>
+
+            <p>Formato: OPUS</p>
+            <audio controls>
+                <source src="Static/audio/steady-ready-go-music-for-video-111413.opus" type="audio/opus">
+            </audio>
+
+            <p>Formato: WAV</p>
+            <audio controls>
+                <source src="Static/audio/steady-ready-go-music-for-video-111413.wav" type="audio/wav">
+            </audio>
+        </div>
+        <div class="section">
+            <h2>Archivos de Video</h2>
+
+            <p>Formato: AVI</p>
+            <video controls width="400">
+                <source src="Static/video/Generación_de_Video_de_Gimnasio.avi" type="video/avi">
+            </video>
+            <p>Formato: MP4</p>
+            <video controls width="400">
+                <source src="Static/video/Generación_de_Video_de_Gimnasio.mp4" type="video/mp4">
+            </video>
+            <p>Formato: webm</p>
+            <video controls width="400">
+                <source src="Static/video/Generación_de_Video_de_Gimnasio.webm" type="video/webm">
+            </video>
+        </div>
+    </div>
+</body>
+
+</html>

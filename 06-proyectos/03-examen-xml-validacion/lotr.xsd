@@ -1,0 +1,134 @@
+<?xml version="1.0"?>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/XML/XmlSchema.xsd to edit this template
+-->
+
+<xs:schema version="1.0"
+           xmlns="https://en.wikipedia.org/wiki/The_Lord_of_the_Rings"
+           targetNamespace="https://en.wikipedia.org/wiki/The_Lord_of_the_Rings"
+           xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified">
+
+    <xs:element name="lotr">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="regiones">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="lugar" minOccurs="1" maxOccurs="3" >
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="nombre" type="xs:string"/>
+                                        <xs:choice>   
+                                            <xs:sequence>    
+                                                <xs:element name="ubicacion" type="xs:string"/>
+                                                <xs:element name="habitantes">
+                                                    <xs:complexType>
+                                                        <xs:simpleContent>
+                                                            <xs:extension base="xs:string">
+                                                                <xs:attribute name="tipo" type="xs:string"/>
+                                                            </xs:extension>
+                                                        </xs:simpleContent>
+                                                    </xs:complexType>
+                                                </xs:element>
+                                            </xs:sequence>   
+                                            <xs:sequence>    
+                                                <xs:element name="habitantes">
+                                                    <xs:complexType>
+                                                        <xs:simpleContent>
+                                                            <xs:extension base="xs:string">
+                                                                <xs:attribute name="tipo" type="xs:string"/>
+                                                            </xs:extension>
+                                                        </xs:simpleContent>
+                                                    </xs:complexType>
+                                                </xs:element>
+                                                <xs:element name="ubicacion" type="xs:string"/>
+                                            </xs:sequence>   
+                                        </xs:choice> 
+                                        <xs:choice>
+                                            <xs:element name="clima" type="xs:string"/>
+                                            <xs:element name="tiempo" type="xs:string"/>
+                                        </xs:choice>
+                                        <xs:element name="personajesIlustres">
+                                            <xs:complexType>
+                                                <xs:sequence>
+                                                    <xs:element name="nombre" type="xs:string" minOccurs="1" maxOccurs="unbounded"/>
+                                                </xs:sequence>
+                                            </xs:complexType>
+                                        </xs:element>
+                                        <xs:element name="esperanzaVida" type="xs:string" minOccurs="0" maxOccurs="1"/>
+                                    </xs:sequence>
+                                    <xs:attribute name="id" id="NCName" use="required"/>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+                <xs:element name="magos">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="istar" minOccurs="1" maxOccurs="3">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="alinacion">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:string">
+                                                    <xs:enumeration value="Bueno"/>
+                                                    <xs:enumeration value="Corrompido"/>
+                                                    <xs:enumeration value="Malvado"/>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+                                        <xs:element name="nombreAlternativos">
+                                            <xs:complexType>
+                                                <xs:sequence>
+                                                    <xs:element name="otroNombre" type="xs:string" minOccurs="1" maxOccurs="3"/>
+                                                </xs:sequence>
+                                            </xs:complexType>
+                                        </xs:element>
+                                        <xs:choice>
+                                            <xs:element name="objetosDelBien">
+                                                <xs:complexType>
+                                                    <xs:sequence>
+                                                        <xs:element name="paraMagia" type="xs:string"/>
+                                                        <xs:element name="paraAtaque" type="xs:string"/>
+                                                    </xs:sequence>
+                                                </xs:complexType>
+                                            </xs:element>
+                                            <xs:element name="objetosDelMal">
+                                                <xs:complexType>
+                                                    <xs:sequence>
+                                                        <xs:element name="principal" type="xs:string"/>
+                                                        <xs:element name="secundario" minOccurs="1" maxOccurs="3">
+                                                            <xs:simpleType>
+                                                                <xs:restriction base="xs:string">
+                                                                    <xs:minLength value="1"/>
+                                                                    <xs:maxLength value="15"/>
+                                                                </xs:restriction>
+                                                            </xs:simpleType>
+                                                        </xs:element>
+                                                    </xs:sequence>
+                                                </xs:complexType>
+                                            </xs:element>
+                                        </xs:choice>
+                                        <xs:element name="lugarFavorito">
+                                            <xs:complexType>
+                                                <xs:simpleContent>
+                                                    <xs:extension base="xs:string">
+                                                        <xs:attribute name="codigo" />
+                                                    </xs:extension>
+                                                </xs:simpleContent>
+                                            </xs:complexType>
+                                        </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="nombreIstar" type="xs:string" use="optional"/>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

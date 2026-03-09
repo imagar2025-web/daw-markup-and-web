@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE lotr SYSTEM "lotr.dtd">
+
+<lotr>
+    <regiones>
+        <lugar id="r01">
+            <nombre>La Comarca</nombre>
+            <ubicacion>Noroeste de la Tierra Media</ubicacion>
+            <habitantes tipo="medianos">Hobbits</habitantes>
+            <clima>Oceanico</clima>
+            <personajesIlustres>
+                <nombre>Bilbo</nombre>
+                <nombre>Sam</nombre>
+                <nombre>Merry</nombre>
+                <nombre>Frodo</nombre>
+            </personajesIlustres>
+        </lugar>
+        <lugar id="r02">
+            <nombre>Rivendel</nombre>
+            <ubicacion>Centro de la Tierra Media</ubicacion>
+            <habitantes tipo="medianos">Elfos</habitantes>
+            <tiempo>Detenido en el tiempo</tiempo>
+            <personajesIlustres>
+                <nombre>Legolas</nombre>
+                <nombre>Galadriel</nombre>
+                <nombre>Celebron</nombre>
+            </personajesIlustres>
+            <esperanzaVida>Eterna</esperanzaVida>
+        </lugar>
+        <lugar id="r03">
+            <nombre>Mordor</nombre>
+            <habitantes>Orcos</habitantes>
+            <ubicacion>Este de la Tierra Media</ubicacion>
+            <clima>Ventoso</clima>
+            <personajesIlustres>
+                <nombre>Sauron</nombre>
+                <nombre>Ella la araña</nombre>
+                <nombre>Gollum</nombre>
+            </personajesIlustres>
+        </lugar>
+    </regiones>
+    <magos>
+        <istar nombreIstar="Gandlaf">
+            <alinacion>Bueno</alinacion>
+            <nombreAlternativos>
+                <otroNombre>Mithrandir</otroNombre>
+                <otroNombre>Tharkún</otroNombre>
+            </nombreAlternativos>
+            <objetosDelBien>
+                <paraMagia>Bastón mágico</paraMagia>
+                <paraAtaque>Espada</paraAtaque>
+            </objetosDelBien>
+            <lugarFavorito codigo="r01">La Comarca</lugarFavorito>
+        </istar>
+        <istar nombreIstar="Saruman">
+            <alinacion>Corrompido</alinacion>
+            <nombreAlternativos>
+                <otroNombre>Zarquino</otroNombre>
+                <otroNombre>Curunír</otroNombre>
+            </nombreAlternativos>
+            <objetosDelMal>
+                <principal>Bastón mágico</principal>
+                <secundario>Palantir</secundario>
+            </objetosDelMal>
+            <lugarFavorito>Isengard</lugarFavorito>
+        </istar>
+        <istar nombreIstar="Sauron">
+            <alinacion>Malvado</alinacion>
+            <nombreAlternativos>
+                <otroNombre>El señor oscuro</otroNombre>
+                <otroNombre>El Nigromante</otroNombre>
+            </nombreAlternativos>
+            <objetosDelMal>
+                <principal>Anillo único</principal>
+                <secundario>Narsils</secundario>
+                <secundario>Palantir</secundario>
+            </objetosDelMal>
+            <lugarFavorito codigo="r03">Mordor</lugarFavorito>
+        </istar>
+    </magos>
+</lotr>

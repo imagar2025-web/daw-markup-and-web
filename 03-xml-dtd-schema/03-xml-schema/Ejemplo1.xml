@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<nota xmlns="htpp://www.google.com"
+      xmlns:xsi="http://www.3ws.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.google.com Ejemplo1.xsd">
+    <de>Juan</de>
+    <para>Pedro</para>
+    <titulo>Inflación en Venezuela</titulo>
+    <cuepro>Esta muy inflado</cuepro>
+    
+</nota>
